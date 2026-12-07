@@ -1,0 +1,7 @@
+# Runtime for the dashboard and database layer (lean: no ML libs needed to read from Postgres)
+streamlit>=1.50
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+pandas>=2.0
+numpy>=1.24
+python-dotenv>=1.0

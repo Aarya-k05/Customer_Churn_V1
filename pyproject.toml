@@ -1,0 +1,11 @@
+[project]
+name = "customer-churn-intelligence"
+version = "0.1.0"
+description = "Industry-agnostic customer churn analytics: Postgres + ML + SHAP (+ RAG assistant, coming)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["app", "ingestion", "ml", "database", "rag"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

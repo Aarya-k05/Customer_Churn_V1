@@ -1,0 +1,8 @@
+# Only needed to SCORE new customers in the app (training happens in Colab).
+# Keep sklearn/xgboost versions equal to the ones in models/model_meta.json ("versions"),
+# otherwise the saved .joblib may not load or may behave differently.
+-r requirements.txt
+scikit-learn
+xgboost
+shap
+joblib
